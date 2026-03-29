@@ -1,0 +1,3 @@
+streamlit
+groq
+load_dotenv
